@@ -1,4 +1,4 @@
-# Targeting plugin version: 1.3.2
+# Targeting plugin version: latest
 # Encoding: UTF-8
 
 
@@ -6,33 +6,33 @@
 Name=Plugin Lirik Mengambang
 Abbreviation=Lirik Mengambang
 Warning=Peringatan
-OpenNew=Open New Window
-CloseAll=Close All Windows
+OpenNew=Buka Jendela Baru
+CloseAll=Tutup Semua Jendela
 
 [FL_Preference]
 ResetDimension=Kembalikan Ukuran Jendela ini
 Preference=Preferensi
-CloseUnsaved=You have unsaved presets
-CloseUnsavedHint=Would you like to save all presets before closing window?
+CloseUnsaved=Anda masih memiliki preset yang belum tersimpan
+CloseUnsavedHint=Anda ingin menyimpan semua preset sebelum menutup jendela?
 
-CreateNewPreset=Create New Preset
-NewPreset=New Preset
-SaveAllPresets=Save All Presets
-PresetsList=Presets List
+CreateNewPreset=Buat Preset Baru
+NewPreset=Preset Baru
+SaveAllPresets=Simpan Semua Preset
+PresetsList=Daftar Preset
 
-DuplicatePreset=Duplicate Preset
-SetAsDefaultPreset=Set as Default Preset
-MoveUp=Move Up
-MoveDown=Move Down
-DeletePreset=Delete Preset
-DeletePresetConfirmTitle=Sure to remove preset "{0}"?
-DeletePresetHint=Any lyrics playing window using this preset will be falling back to default preset.
+DuplicatePreset=Duplikat Preset
+SetAsDefaultPreset=Atur sebagai Preset Bawaan
+MoveUp=Pindahkan ke Atas
+MoveDown=Pindahkan ke Bawah
+DeletePreset=Hapus Preset
+DeletePresetConfirmTitle=Yakin untuk menghapus preset "{0}"?
+DeletePresetHint=Beberapa jendela pemutaran lirik menggunakan preset ini akan beralih menggunakan preset bawaan.
 
-SelectedPreset=Selected Preset:
-SavePreset=Save Preset
-DiscardChange=Discard Changes
-ApplyToAll=Apply to All Windows
-ApplyToAllHint=Apply this preset to all lyrics playing windows
+SelectedPreset=Preset yang Dipilih:
+SavePreset=Simpan Preset
+DiscardChange=Batalkan Perubahan
+ApplyToAll=Terapkan ke Semua Jendela
+ApplyToAllHint=Terapkan preset ini untuk semua jendela pemutaran lirik
 
 PlayStyleGroupTitle=Style Pemutaran
 PlayStyle=Style Pemutaran Lirik
@@ -46,11 +46,11 @@ FadeDurationDescription=Dengan mengaturnya ke 0, tidak ada animasi fade yang dia
 LetterSpacingAnimationSpeed=Kecepatan Animasi Jarak Antar Huruf
 LetterSpacingAnimationSpeedDescription=Dengan mengatur preferensi ke value non-zero, animasi marquee akan dimatikan sementara spasi antar huruf akan dianimasikan.
 TwoLinePlacement=Placement of two lines
-TwoLinePlacement_OppositeEdge=One left, one right
-TwoLinePlacement_OppositeEdgeReverse=One right, one left
-TwoLinePlacement_Center=Center
+TwoLinePlacement_OppositeEdge=Satu kiri, satu kanan
+TwoLinePlacement_OppositeEdgeReverse=Satu kanan, satu kiri
+TwoLinePlacement_Center=Tengah
 TwoLineVerticalGap=Pemisah Dua' Baris'
-IgnoreEmptyLine=Ignore Empty Lyrics Line
+IgnoreEmptyLine=Abaikan Baris Lirik Kosong
 
 WhenUnSyncedLyricsFound=Untuk Lirik yang Tidak Tersinkronkan
 WhenUnSyncedLyricsFound_DoNotShow=Jangan Tampilkan
@@ -76,16 +76,16 @@ StrokeShadowGroupHint=Bayangan Stroke bekerja lebih baik untuk teks stroke
 
 TextStrokeGroupTitle=Pengaturan Teks Stroke
 TextStrokeThickness=Thickness
-TextStrokeOutside=Use Outer Stroke
+TextStrokeOutside=Gunakan Outer Stroke
 TextStrokeOutsideDescription=Garis luar (Outer Stroke) ditampilkan di luar warna teks, sedangkan garis dalam (Inner Stroke) bertindak sebaliknya;\nGaris dalam (Inner Stroke) tidak akan ditampilkan dalam mode Karaoke, preferensi ini selalu diaktifkan saat ini
 
-FontSettingsGroupTitle=Pengaturan Fon
-FontLatin=Fon Latin
-FontMain=Fon Utama
+FontSettingsGroupTitle=Pengaturan Font
+FontLatin=Font Latin
+FontMain=Font Utama
 FontSize=Ukuran
 Weight=Besar
 LetterSpacing=Huruf Pemisah
-MultiLineTextAlignment=Multi-line Text Alignment
+MultiLineTextAlignment=Teks Multi-baris Merata
 
 WindowSettingsGroupTitle=Pengaturan Jendela
 BackgroundColor=Warna Latar
@@ -93,7 +93,7 @@ EdgeFeatherWidth=Lebar Bulu Tepi
 ClickThrough=Melalui-Klik
 ToggleClickThrough=Tombol Melalui-Klik
 AlwaysHideTaskbar=Selalu Sembunyikan di Taskbar
-AlwaysHideTaskbarDescription=Jika fitur ini diaktifkan, jendela lirik mengambang juga akan meminimalkan jika mengklik kanan atas tombol di jendela utama AIMP, untuk mencegah ini, anda bisa meminimalkan AIMP 1. gunakan menu konteks ikon baki - "Minimalkan ke Baki"; 2. Atau dengan mengatur tindakan tetikus apapun(seperti Sekali-Klik) untuk "Tampilkan/Sembunyikan Jendela Utama", dan mimalkan AIMP dengan melakukan hal tersebut.
+AlwaysHideTaskbarDescription=Jika fitur ini diaktifkan, jendela lirik mengambang juga akan meminimalkan jika mengklik kanan atas tombol di jendela utama AIMP, untuk mencegah ini, anda bisa meminimalkan AIMP \n1. gunakan menu konteks ikon baki - "Minimalkan ke Baki";\n2. Atau dengan mengatur tindakan tetikus apapun(seperti Sekali-Klik) untuk "Tampilkan/Sembunyikan Jendela Utama", dan mimalkan AIMP dengan melakukan hal tersebut.
 HideWhenNoLyrics=Sembunyikan Jika Tidak Ada Lirik
 ShowOnTopmost=Selalu di Atas
 Off=Nonaktif
@@ -109,8 +109,8 @@ KaraokeEnableAskDescription=Preferensi lengkap karaoke lainnya ada di panel lain
 KaraokeSpecific=Prefrensi Unggulan Karaoke
 KaraokeTransitionWidth=Lebar Area Transisi Karaoke
 
-OpenNew=Open New
-CloseAll=Close All
+OpenNew=Buka Baru
+CloseAll=Tutup Semua
 
 Save=Simpan & Terapkan
 Apply=Terapkan
@@ -123,18 +123,18 @@ Unit_ms=(ms)
 
 [FL_Editor]
 Name=Penyunting Lirik
-RestoreAsk=You have unsaved edits with current song before, would you like to restore?
+RestoreAsk=Anda memiliki perubahan lagu saat ini yang belum disimpan sebelumnya, anda ingin memulihkannya?
 
-ArtistPlaceholder=Artist performing the song
-ComposerPlaceholder=Composer of the song
-Length=Length
-LengthPlaceholder=Length of the song in mm:ss
+ArtistPlaceholder=Artis yang menyanyikan lagu ini
+ComposerPlaceholder=Komposer lagu
+Length=Panjang
+LengthPlaceholder=Panjang lagu dalam mm:ss
 Offset=Pergeseran
-OffsetPlaceholder=Lyrics time offset in ms. The value is prefixed with either "+" or "-", with "+" causing lyrics to appear sooner
-By=Lrc By
-ByPlaceholder=Author of the LRC file
+OffsetPlaceholder=Waktu jeda lirik dalam dtk. Value tersebut diawali dengan tanda "+" atau "-", di mana tanda "+" menyebabkan lirik muncul lebih awal.
+By=Lrc Oleh
+ByPlaceholder=Penulis berkas LRC
 
-LyricsLines=Lyrics Lines
+LyricsLines=Baris Lirik
 Insert=Sisipkan
 InsertTimestamp=Sisipkan Timestamp
 InsertTimestampDetail=Sisipkan Timestamp untuk Baris Saat Ini
@@ -144,60 +144,60 @@ ReplaceTimestampDetail=Timpa Timestamp di Baris Saat Ini
 Remove=Hapus
 RemoveTimestamp=Hapus Timestamp
 RemoveTimestampDetail=Hapus Timestamp dari Baris Saat Ini
-IncreaseFontSize=Increase Font Size
-DecreaseFontSize=Decrease Font Size
-Replay=Replay Editing Song
-Resume=Resume Playback
-Pause=Pause Playback
-Backward=Backward {0} seconds
-Forward=Forward {0} seconds
+IncreaseFontSize=Naikkan Ukuran Font
+DecreaseFontSize=Kurangi Ukuran Font
+Replay=Putar ulang Lagu yang Diubah
+Resume=Lanjutkan Pemutaran
+Pause=Jeda Pemutaran
+Backward=Mundur {0} detik
+Forward=Maju {0} detik
 Caching=Caching....
 Cached=Cached
 
 CondensedAsk=Condensed?
-CondensedAskDescription=If enabled, lines with identical lyric text will be combined to same line in saved lrc file
-SaveLyrics=Save Lyrics....
-Success=Success
-SuccessSaveMsg=Lyrics file has been saved to {0} !
-Failure=Failure
-FailureSaveMsg=Cannot save lyrics file to {0} with error message {1}
+CondensedAskDescription=Jika diaktifkan, baris dengan lirik teks yang identik akan dikombinasikan dengan baris yang sama di berkas lrc yang tersimpan
+SaveLyrics=Simpan Lirik....
+Success=Berhasil
+SuccessSaveMsg=Berkas lirik sudah disimpan ke {0} !
+Failure=Gagal
+FailureSaveMsg=Tidak dapat menyimpan berkas lirik ke {0} dengan pesan kesalahan {1}
 
 [FL_Play]
-Name=Lyrics Playing Window
+Name=Jendela Pemutaran Lirik
 StartEditLyrics=Buat / Sunting Lirik
 ResetPositionAndDimension=Kembalikan Posisi & Dimensi
 CenterHorizontally=Jendela Horizontal Tengah
-ActivePreset=Active Preset
+ActivePreset=Preset Aktif
 OpenPreference=Preferensi....
-OpenPreferencePreset=Presets & Preferences....
-Encoding=Character Encoding
-EncodingAuto=Auto Detection
-EncodingInternational=International
-PerFileEncoding=Set Encoding Per Lyrics File
+OpenPreferencePreset=Preset & Preferensi....
+Encoding=Pengkodean Karakter
+EncodingAuto=Auto Deteksi
+EncodingInternational=Internasional
+PerFileEncoding=Atur Enkoding Per Berkas Lirik
 WebViewNotInstalled=Edge WebView2 is tidak terinstal di sistem anda, apakah anda ingin mengunduhnya?
 WebViewNotInstalled2=Edge WebView2 tidak terinstal di sistem anda, plugin mungkin tidak akan bekerja >.<, anda bisa mengunduh dan menginstalnya dari
 WebViewLowVersion=Anda menggunakan versi lama({0} < 124) dari Edge WebView2, mungkin Plugin Lirik Mengambang tidak berfungsi sebagai mana mestinya. Anda bisa mencoba untuk memperbarui Peramban Edge anda.
 WebViewNavigationFailure=Edge WebView2 gagal dinavigasikan >.< Periksa jika anda menyalin berkas plugin dengan benar. Jika masalah ini masih berlanjut, silahkan laporkan ke pengembang, terima kasih!
 
 [FL_OptionFrame]
-BtnOpenPreferenceWindow=Presets && Preferences....
-GbLyricsWindowsHandyControl=Lyrics Playing Windows Batch Control
+BtnOpenPreferenceWindow=Preset && Preferensi....
+GbLyricsWindowsHandyControl=Kontrol Batch Jendela Pemutaran Lirik
 BtnResetLyricsWindowLocation=Kembalikan Posisi Jendela Pemutaran dan Dimensi
 BtnDisableClickThrough=Nonaktifkan Jendela Pemutaran Lirik Klik-Lanjutkan
-BtnCloseAllWindows=Close All Windows
+BtnCloseAllWindows=Tutup Semua Jendela
 
 [FL_IssueMessage]
 DotnetNotInstalled=.NET Desktop Runtime {0} tidak terinstal >.<\n Anda ingin mengunduhnya? ({1})
 LoadFailure=Gagal memuat plugin! Kode Kesalahan: 0x{0}\nUntuk pemecahan masalah, silahkan konfirmasi\n1. Jika .NET Desktop Runtime {1} sudah terinstal dengan benar;\n2. Jika ada plugin lain yang menyebabkan bentrok.\nJangan ragu untuk menghubungi developer({2}) di forum AIMP atau Github jika masalah masih ada, terima kasih!
 
 [FL_About]
-PluginDescription=Play, make or edit synchronized lyrics for playing song on floating window.
-PluginBy=Designed & Programmed by {0}
-IconDesign=Plugin Icon Designed by
-MyWish=Hope you enjoy my plugin! :)
-Translations=Translations Contributor
-SpecialThanksTo=Special Thanks To
-SpecialThank=she sings, and continue singing for us all along the way!
-Support1=If you like my plugin, you can support my work by giving the Github repository a star:
-Support2=Plugin will become open-source at some point, thank you for your support!
-LibraryUsed=Software Libraries Used
+PluginDescription=Putar, buat atau menyunting lirik tersinkronisai untuk memutar lagu di jendela mengambang.
+PluginBy=Didesain & Diprogram oleh {0}
+IconDesign=Ikon Plugin Didesain oleh
+MyWish=Saya berharap anda menikmati plugin buatanku! :)
+Translations=Kontributor Penerjemah
+SpecialThanksTo=Special Thanks Kepada
+SpecialThank=dia menyanyi, dan terus menyanyi untuk kita semua selamanya!
+Support1=Jika anda menyukai plugin buatanku, anda bisa mendukung karyaku dengan memberinya bintang (star) di repositori Github:
+Support2=Plugin ini nantinya akan dibuat open-source dalam beberapa point, terima kasih atas dukungan anda!
+LibraryUsed=Pustaka Perangkat Lunak yang Digunakan

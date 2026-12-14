@@ -1,5 +1,14 @@
 ### Change Logs
 
+#### 1.5.0 (2026.12.14)
+
+- Fix: Animation behaves abnormally in some case after lyrics playing window opened
+- Fix: In version 1.3.0, there is a feature that window will become less transparent at some condition; There's a visual bug while window is resizing, that less transparent color is not applied to window
+- Fix: Plugin's local hotkey does not register properly
+- Optimize: Change appearance of active preset indicator on lyrics playing window, and it also supports to switch presets now
+- Localization: Update Indonesia localization to latest (by @naturbrilian)
+- Chore: no longer targeting .NET 8
+
 #### 1.5.0-rc.3 (2026.11.24)
 
 - Feat: Add sub-menuitems to "Floating Lyrics" menu item on AIMP's main menu, allows to:
